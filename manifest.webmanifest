@@ -1,0 +1,10 @@
+{
+  "name": "400K Priv",
+  "short_name": "400K Priv",
+  "description": "Central de downloads e ferramentas de produtividade",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0b14",
+  "theme_color": "#0d0b14",
+  "icons": []
+}

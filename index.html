@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0b14" />
+  <meta name="description" content="400K Priv — sua central privada de downloads e ferramentas de produtividade." />
+  <title>400K Priv — Central de ferramentas</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-row"><div class="brand-mark">4K</div><div class="brand-copy"><strong>400K <span>PRIV</span></strong><small>TOOLS & DOWNLOADER</small></div><button class="icon-btn collapse-btn" id="collapseBtn" aria-label="Recolher menu">☰</button></div>
+      <div class="nav-caption">ESPAÇO DE TRABALHO</div>
+      <nav id="mainNav" class="main-nav">
+        <button class="nav-item active" data-page="home"><span class="nav-icon">⌂</span><span>Visão geral</span></button>
+        <button class="nav-item" data-page="downloads"><span class="nav-icon">⇩</span><span>Downloader</span></button>
+        <button class="nav-item" data-page="queue"><span class="nav-icon">▤</span><span>Fila de downloads</span><span class="nav-count" id="queueCount">0</span></button>
+        <button class="nav-item" data-page="history"><span class="nav-icon">◷</span><span>Histórico</span></button>
+        <div class="nav-caption nav-caption-spaced">FERRAMENTAS</div>
+        <button class="nav-item" data-page="pdf"><span class="nav-icon">▧</span><span>PDF Tools</span></button>
+        <button class="nav-item" data-page="images"><span class="nav-icon">▣</span><span>Image Tools</span></button>
+        <button class="nav-item" data-page="ai"><span class="nav-icon">✳</span><span>AI Tools</span></button>
+        <button class="nav-item" data-page="media"><span class="nav-icon">▷</span><span>Media Tools</span></button>
+        <button class="nav-item" data-page="files"><span class="nav-icon">▱</span><span>File Tools</span></button>
+      </nav>
+      <div class="sidebar-bottom"><button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span><span>Configurações</span></button><div class="privacy-card"><span class="privacy-dot"></span><div><b>Privacidade primeiro</b><small>Arquivos processados localmente sempre que possível.</small></div></div><div class="version">400K PRIV · WEB EDITION</div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="mobile-brand"><div class="brand-mark">4K</div><b>400K <span>PRIV</span></b></div><div class="breadcrumb" id="breadcrumb">Visão geral <span>/</span> Central de ferramentas</div><div class="top-actions"><span class="local-badge"><i></i> Downloader online</span><button class="avatar" title="400K Priv">4K</button></div></header>
+      <section id="pageContent" class="page-content"></section>
+      <footer class="footer"><span>© 2026 400K Priv</span><span>Feito para simplificar seu fluxo de trabalho.</span></footer>
+    </main>
+  </div>
+  <input id="globalFileInput" type="file" hidden />
+  <div class="toast" id="toast" role="status"></div>
+  <script src="src/app.js"></script>
+</body>
+</html>
